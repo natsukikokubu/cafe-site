@@ -1,18 +1,12 @@
 import { site } from "@/data/site";
+import Header from "./Header";
 
 const yen = (n: number) => `¥${n.toLocaleString("ja-JP")}`;
 
 export default function Home() {
   return (
     <>
-      <header className="header">
-        <a href="#top" className="logo">{site.name}</a>
-        <nav className="nav">
-          <a href="#concept">コンセプト</a>
-          <a href="#menu">メニュー</a>
-          <a href="#access">アクセス</a>
-        </nav>
-      </header>
+      <Header name={site.name} />
 
       <main id="top">
         {/* ヒーロー */}
