@@ -7,11 +7,12 @@ export const site = {
   description: "【仮】自家焙煎のコーヒーと手づくりの焼き菓子のお店です。",
 
   concept: {
-    title: "コンセプト",
+    title: "街のコーヒーの、拠点。",
     body: [
-      "【仮】駅から少し離れた住宅街の、小さなカフェです。",
-      "【仮】豆は毎週店内で焙煎し、焼き菓子は毎朝ひとつずつ焼いています。",
-      "【仮】おひとりでも、ご友人とでも、気軽に立ち寄ってください。",
+      "朝7時、まだ静かな目黒の街で店を開けます。",
+      "出勤前の一杯も、休日の朝ごはんも、帰り道の一休みも。",
+      "ひとりでも、家族でも、わんちゃんと一緒でも。",
+      "いつ戻ってきても変わらずそこにある、コーヒーの基地でありたい。",
     ],
     image: "/images/concept.jpg", // public/images/ に置いた画像
   },
@@ -59,7 +60,7 @@ export const site = {
       "https://www.google.com/maps?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%9B%AE%E9%BB%92%E5%8C%BA%E7%9B%AE%E9%BB%922-8-8&output=embed",
   },
 
-  instagram: "", // 例: "https://www.instagram.com/xxxx"
+  instagram: "https://www.instagram.com/coffeebase.meguro/",
 };
 
 export type Site = typeof site;
