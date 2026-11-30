@@ -2,7 +2,7 @@
 // 【仮】と書いてある部分は、素材が届いたら差し替えてください。
 
 export const site = {
-  name: "【仮】Cafe Komorebi",
+  name: "BAR Coffee Base",
   tagline: "【仮】木漏れ日のなかで、ゆっくり一杯。",
   description: "【仮】自家焙煎のコーヒーと手づくりの焼き菓子のお店です。",
 
