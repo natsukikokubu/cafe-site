@@ -3,8 +3,8 @@
 
 export const site = {
   name: "COFFEE BASE MEGURO",
-  tagline: "【仮】木漏れ日のなかで、ゆっくり一杯。",
-  description: "【仮】自家焙煎のコーヒーと手づくりの焼き菓子のお店です。",
+  tagline: "COFFEE BASE MEGURO",
+  description: "テラスでも、カウンターでも。好きな過ごし方で。",
 
   concept: {
     title: "街のコーヒーの、拠点。",
