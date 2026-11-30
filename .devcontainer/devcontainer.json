@@ -1,6 +1,9 @@
 {
   "name": "cafe-site",
   "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "features": {
+    "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {}
+  },
   "postCreateCommand": "npm install",
   "postAttachCommand": "npm run dev",
   "forwardPorts": [3000],
@@ -9,7 +12,7 @@
   },
   "customizations": {
     "vscode": {
-      "extensions": ["dbaeumer.vscode-eslint", "esbenp.prettier-vscode"]
+      "extensions": ["anthropic.claude-code","dbaeumer.vscode-eslint", "esbenp.prettier-vscode"]
     }
   }
 }
